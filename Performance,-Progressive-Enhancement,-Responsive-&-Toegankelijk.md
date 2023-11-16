@@ -1,4 +1,11 @@
 ## Performance
+![](https://media.discordapp.net/attachments/793090681010257933/1174831000178663484/Screenshot_2023-11-16_225806.png?ex=656905a1&is=655690a1&hm=c86cabbd53b4ba5444900bc3559101f1d4b32c1c132c471699b2c8f44528ffcd&=)
+
+Ik heb een lighthouse test gedaan op mijn pagina om te kijken hoe de performance ervan is. Hier kwam ik op uit dat hij al best goed is, dit is dan ook alleen een formulier dus is er niet heel veel wat het ervan kan aftrekken.
+
+![](https://cdn.discordapp.com/attachments/793090681010257933/1174831000438706216/Screenshot_2023-11-16_225830.png?ex=656905a1&is=655690a1&hm=8c0cfaa39e409620640b448d281a3011983f1c4724ad8760cf54637a246d797b&)
+
+Op mijn localhost is mijn performance natuurlijk wel nog een stuk slechter is, dit komt omdat er veel javascript code is die niet gebruikt word. Sveltekit zorgt er automatisch voor dat deze code word uitgeschakeld waardoor dit op de live versie geen probleem meer is.
 
 ## Progressive Enhancement
 
@@ -22,3 +29,5 @@ input[type=text] {
 
 
 ## Toegankelijk
+
+Ik heb gewerkt om mijn component ook toegankelijk te maken, dit heb ik bijvoorbeeld gedaan door ervoor te zorgen dat je gemakkelijk door de website heen kunt tabben en dat je ook gemakkelijk kunt zien waar je bent als je dit doet. Dit heb ik dan dus bijvoorbeeld gedaan door een goeie semantische HTML te maken. Ook heb ik nog andere simpele dingen toegevoegd zoals een title voor screan readers en een beschrijving in het input veld.
