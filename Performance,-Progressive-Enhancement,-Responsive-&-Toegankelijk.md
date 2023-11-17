@@ -1,3 +1,35 @@
+## Component
+
+Ik ben begonnen door een component aan te maken en die te importen in mijn page.svelte.
+```JS
+import Add from '$lib/components/Add.svelte'
+```
+Vervolgens heb ik deze ook aangeroepen in mijn body om hem te kunnen tonen.
+```HTML
+<body>
+    <Add />
+</body>
+```
+Toen heb ik de onderstaande code geschreven om een formulier te maken waar later mogelijk een website link van een partner mee toegevoegd zou kunnen worden.
+```HTML
+<section class="content-container">
+    <article class="tip-container">
+        <p class="tip">Tip</p>
+        <p>Voeg een bestaande url toe van de website van een partner!</p>
+    </article>
+
+    <section class="form-container">
+        <p>Voeg een pagina titel toe</p>
+        <input type="text" placeholder="Titel van pagina..."><br>
+
+        <p>Voeg een Partner URL toe</p>
+        <input type="text" placeholder="Link naar pagina..."><br>
+
+        <button class="add-button">Project Toevoegen</button>
+    </section>
+</section>
+```
+
 ## Performance
 ![](https://media.discordapp.net/attachments/793090681010257933/1174831000178663484/Screenshot_2023-11-16_225806.png?ex=656905a1&is=655690a1&hm=c86cabbd53b4ba5444900bc3559101f1d4b32c1c132c471699b2c8f44528ffcd&=)
 
