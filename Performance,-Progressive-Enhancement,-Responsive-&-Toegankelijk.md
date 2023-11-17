@@ -9,6 +9,8 @@ Op mijn localhost is mijn performance natuurlijk wel nog een stuk slechter is, d
 
 ## Progressive Enhancement
 
+Ik ben begonnen met het coderen van de HTML van mijn component en heb vervolgens er CSS op toegevoegd zodat het er goed uit ziet, dit doe ik zoals er bijvoorbeeld CSS weg zou kunnen vallen alles nogsteeds in logische volgorde staat vanuit de HTML. Voor de rest heb ik niet veel Progressive Enhancement kunnen toepassen aangezien dit een simpel formulier is en hier niet veel javascript nog in zit.
+
 ## Responsive
 
 Ik heb gewerkt om mijn component responsive te maken zodat het makkelijk zichtbaar is op vershillende devices. Hieronder staat een mediaquery die ik hiervoor heb gebruikt, deze code zorgt ervoor dat zodra een scherm kleiner dan 850 pixels word flex wrap aangaat. Dit zorgt ervoor dat de content onder elkaar komt te staan.
